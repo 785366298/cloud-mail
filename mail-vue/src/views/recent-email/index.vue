@@ -15,7 +15,7 @@ defineOptions({
 
 const router = useRouter()
 
-function formatUtc(date) {
+/* email.create_time 由 SQLite CURRENT_TIMESTAMP 以 UTC 'YYYY-MM-DD HH:mm:ss' 存储，后端 /allEmail/list 按 startDate/endDate 与之做字符串比较，故这里必须传同格式 UTC 时间。 */ function formatUtc(date) {
   return date.toISOString().slice(0, 19).replace('T', ' ')
 }
 
@@ -26,8 +26,8 @@ async function getEmailList(emailId, size) {
     emailId,
     size,
     type: 'all',
-    startTime: formatUtc(start),
-    endTime: formatUtc(now)
+    startDate: formatUtc(start),
+    endDate: formatUtc(now)
   })
 }
 
