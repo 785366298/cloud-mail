@@ -99,7 +99,7 @@ const routers = {
             menu: true
         }
     }],
-    'all-email:query': [{
+    'all-email:query': [{         path: '/recent-mail',         name: 'recent-email',         component: () => import('@/views/recent-email/index.vue'),         meta: {             title: 'recentHour',             name: 'recent-email',             menu: true         }     }, {
         path: '/all-mail',
         name: 'all-email',
         component: () => import('@/views/all-email/index.vue'),
