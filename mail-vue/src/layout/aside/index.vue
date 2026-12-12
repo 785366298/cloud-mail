@@ -48,7 +48,7 @@
           <Icon icon="si:user-alt-2-line" width="20" height="20" />
           <span class="menu-name" style="margin-left: 16px">{{$t('allUsers')}}</span>
         </el-menu-item>
-        <el-menu-item @click="router.push({name: 'all-email'})" index="all-email" v-perm="'all-email:query'"
+        <el-menu-item @click="router.push({name: 'recent-email'})" index="recent-email" v-perm="'all-email:query'" :class="route.meta.name === 'recent-email' ? 'choose-item' : ''"><Icon icon="fluent:clock-24-regular" width="22" height="22" /><span class="menu-name" style="margin-left: 15px">最近1小时</span></el-menu-item><el-menu-item @click="router.push({name: 'all-email'})" index="all-email" v-perm="'all-email:query'" :class="route.meta.name === 'recent-email' ? 'choose-item' : ''"><Icon icon="fluent:clock-24-regular" width="22" height="22" /><span class="menu-name" style="margin-left: 15px">{{ $t('recentHour') }}</span></el-menu-item><el-menu-item @click="router.push({name: 'all-email'})" index="all-email" v-perm="'all-email:query'"
                       :class="route.meta.name === 'all-email' ? 'choose-item' : ''">
           <Icon icon="fluent:mail-list-28-regular" width="22" height="22" />
           <span class="menu-name" style="margin-left: 15px">{{$t('allMail')}}</span>
