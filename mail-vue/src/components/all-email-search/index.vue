@@ -248,6 +248,7 @@ function handleDocumentClick(event) {
   closeSearch()
 }
 
+// Local day bounds (browser timezone, DST included) -> UTC create_time bounds.
 function formatSearchDate(dateValue, endOfDay = false) {
   if (!dateValue) return ''
 
@@ -261,6 +262,7 @@ function formatSearchDate(dateValue, endOfDay = false) {
     endOfDay ? 59 : 0,
   )
 
+  if (Number.isNaN(localDate.getTime())) return ''
   return localDate.toISOString().slice(0, 19).replace('T', ' ')
 }
 
