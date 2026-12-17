@@ -7,7 +7,7 @@ const en = {
     settings: 'Settings',
     analytics: 'Dashboard',
     allUsers: 'Users',
-    recentHour: 'Last Hour', allMail: 'All Mail',
+    allMail: 'All Mail',
     permissions: 'Role',
     inviteCode: 'Invite Code',
     SystemSettings: 'System Settings',
